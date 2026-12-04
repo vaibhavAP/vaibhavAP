@@ -29,12 +29,13 @@ def gql(query, **variables):
 
 
 def fetch():
-    since = (datetime.now(timezone.utc) - timedelta(days=365)).strftime("%Y-%m-%dT%H:%M:%SZ")
-    uid = gql("query($l:String!){user(login:$l){id}}", l=LOGIN)["user"]["id"]
     q = """
-    query($l:String!, $uid:ID!, $since:GitTimestamp!, $cursor:String) {
+    query($l:String!, $cursor:String) {
       user(login:$l) {
+        pullRequests { totalCount }
+        issues { totalCount }
         contributionsCollection {
+          contributionCalendar { weeks { contributionDays { weekday contributionCount } } }
           totalCommitContributions restrictedContributionsCount
           totalPullRequestContributions totalIssueContributions
           totalPullRequestReviewContributions
@@ -50,16 +51,13 @@ def fetch():
             name isPrivate
             primaryLanguage { name color }
             languages(first: 10, orderBy: {field: SIZE, direction: DESC}) { edges { size node { name color } } }
-            defaultBranchRef { target { ... on Commit {
-              history(first: 100, since: $since, author: {id: $uid}) { nodes { committedDate } }
-            } } }
           }
         }
       }
     }"""
     repos, cursor, first = [], None, None
     while True:
-        kw = dict(l=LOGIN, uid=uid, since=since)
+        kw = dict(l=LOGIN)
         if cursor:
             kw["cursor"] = cursor
         data = gql(q, **kw)["user"]
@@ -69,6 +67,7 @@ def fetch():
         if not page["hasNextPage"]:
             break
         cursor = page["endCursor"]
+    first["contributionsCollection"]["_user"] = first
     return first["contributionsCollection"], [r for r in repos if r["name"].lower() != LOGIN.lower()]
 
 
@@ -102,12 +101,14 @@ def main():
     os.makedirs(OUT, exist_ok=True)
     private = sum(r["isPrivate"] for r in repos)
     commits = cc["totalCommitContributions"] + cc["restrictedContributionsCount"]
+    user = cc.pop("_user")
+    days = [d for w in cc["contributionCalendar"]["weeks"] for d in w["contributionDays"]]
+    total_contrib = sum(d["contributionCount"] for d in days)
 
     # 1. Stats
-    items = [("Commits (last 12 months)", commits),
-             ("Pull requests", cc["totalPullRequestContributions"]),
-             ("Code reviews", cc["totalPullRequestReviewContributions"]),
-             ("Issues", cc["totalIssueContributions"]),
+    items = [("Contributions (12 months)", total_contrib),
+             ("Pull requests (all time)", user["pullRequests"]["totalCount"]),
+             ("Issues (all time)", user["issues"]["totalCount"]),
              ("Own projects", f"{len(repos)}  ({len(repos) - private} public, {private} private)")]
     body = "".join(f'<circle cx="31" cy="{72 + i * 30}" r="4" fill="{ACCENT}"/>'
                    f'<text x="45" y="{77 + i * 30}" fill="{TEXT}" font-size="14">{escape(k)}:</text>'
@@ -143,28 +144,28 @@ def main():
         label = "Private project" if repo["isPrivate"] else repo["name"]
         lang = repo["primaryLanguage"] or {}
         rows.append((label, c["contributions"]["totalCount"], lang.get("color")))
+    if cc["restrictedContributionsCount"]:
+        rows.append(("Company / org repos", cc["restrictedContributionsCount"], "#e0af68"))
     rows.sort(key=lambda x: -x[1])
     open(f"{OUT}/active-projects.svg", "w").write(
-        bars(rows, "Most active projects (12 months)", lambda v: f"{v} commits"))
+        bars(rows, "Where my work went (12 months)", lambda v: f"{v} contributions"))
 
-    # 5. Productive time (IST)
-    hours = [0] * 24
-    for r in repos:
-        target = (r.get("defaultBranchRef") or {}).get("target") or {}
-        for n in (target.get("history") or {}).get("nodes", []):
-            t = datetime.strptime(n["committedDate"], "%Y-%m-%dT%H:%M:%SZ").replace(tzinfo=timezone.utc)
-            hours[t.astimezone(IST).hour] += 1
-    top = max(hours) or 1
+    # 5. Contributions by weekday (includes private work)
+    names = ["Sun", "Mon", "Tue", "Wed", "Thu", "Fri", "Sat"]
+    week = [0] * 7
+    for d in days:
+        week[d["weekday"]] += d["contributionCount"]
+    top = max(week) or 1
     body = [f'<line x1="40" y1="190" x2="440" y2="190" stroke="{MUTED}" stroke-width="1"/>']
-    for h, v in enumerate(hours):
-        bh = 120 * v / top
-        body.append(f'<rect x="{42 + h * 16.5:.1f}" y="{190 - bh:.1f}" width="12" height="{bh:.1f}" rx="2" fill="{ACCENT}"/>')
-        if h % 3 == 0:
-            body.append(f'<text x="{48 + h * 16.5:.1f}" y="206" fill="{MUTED}" font-size="11" text-anchor="middle">{h}</text>')
-    body.append(f'<text x="440" y="222" fill="{MUTED}" font-size="11" text-anchor="end">hour of day (IST)</text>')
-    open(f"{OUT}/productive-time.svg", "w").write(card("Commits by hour (12 months)", "".join(body), 235))
+    for i, v in enumerate(week):
+        bh = 115 * v / top
+        x = 52 + i * 55
+        body.append(f'<rect x="{x}" y="{190 - bh:.1f}" width="34" height="{bh:.1f}" rx="3" fill="{ACCENT}"/>'
+                    f'<text x="{x + 17}" y="{184 - bh:.1f}" fill="{MUTED}" font-size="11" text-anchor="middle">{v}</text>'
+                    f'<text x="{x + 17}" y="207" fill="{TEXT}" font-size="12" text-anchor="middle">{names[i]}</text>')
+    open(f"{OUT}/weekday.svg", "w").write(card("Contributions by weekday (12 months)", "".join(body), 225))
 
-    print(f"Wrote cards for {len(repos)} repos ({private} private), {commits} commits")
+    print(f"Wrote cards for {len(repos)} repos ({private} private), {total_contrib} contributions")
 
 
 if __name__ == "__main__":
