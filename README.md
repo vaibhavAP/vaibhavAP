@@ -50,34 +50,6 @@ Angular · TypeScript · RxJS · React · Tailwind CSS · Bootstrap · REST APIs
 
 ## 💼 Experience
 
-### Project-wise timeline
-
-```mermaid
-gantt
-    title Career timeline
-    dateFormat YYYY-MM
-    axisFormat %Y
-    section GonnaOrder
-    Full Stack Developer              :2020-05, 2021-05
-    Part-time                         :2021-06, 2023-06
-    Full Stack Dev and Release Manager :2023-07, 2025-12
-    section Prodapt
-    Software Engineer                 :2021-05, 2023-06
-    section Dev Inventive
-    Sr. Full Stack Developer          :active, 2025-12, 2026-12
-    section FindNeo
-    Frontend Engineer (Contract)      :active, 2026-09, 2026-12
-```
-
-```mermaid
-pie showData
-    title Years per company
-    "GonnaOrder" : 3.6
-    "Prodapt" : 2.2
-    "Dev Inventive Solutions" : 1.0
-    "FindNeo (current)" : 0.2
-```
-
 ### Frontend Engineer (Contract) · Fitupco (FindNeo) · Freelance
 *Sep 2026 – Present · India · Remote*
 
