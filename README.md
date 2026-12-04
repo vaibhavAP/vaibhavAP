@@ -1,5 +1,7 @@
 # Hi, I'm Vaibhav Anand Pandey 👋
 
+![Profile views](https://komarev.com/ghpvc/?username=vaibhavAP&label=Profile%20views&color=7aa2f7&style=for-the-badge)
+
 ### Senior Frontend Engineer | Angular | React | TypeScript | Agentic AI | AI-Assisted Software Engineering
 
 📍 Uttar Pradesh, India
@@ -14,9 +16,43 @@ I also work with agentic AI tools every day. With Claude Code and MCP integratio
 
 Open to remote roles worldwide, and on-site or hybrid roles in Pune and Mumbai: full-time, contract or freelance. Immediate joiner.
 
+## 📊 GitHub analytics
+
+*Live: refreshed automatically every 6 hours.*
+
+<p align="center">
+  <img src="./profile-summary-card-output/tokyonight/0-profile-details.svg" alt="Contributions" width="100%" />
+</p>
+<p align="center">
+  <img src="./profile-summary-card-output/tokyonight/3-stats.svg" alt="GitHub stats" width="49%" />
+  <img src="./profile-summary-card-output/tokyonight/4-productive-time.svg" alt="Productive time" width="49%" />
+</p>
+<p align="center">
+  <img src="./profile-summary-card-output/tokyonight/1-repos-per-language.svg" alt="Projects per language" width="49%" />
+  <img src="./profile-summary-card-output/tokyonight/2-most-commit-language.svg" alt="Most committed languages" width="49%" />
+</p>
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/vaibhavAP/vaibhavAP/output/github-snake-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/vaibhavAP/vaibhavAP/output/github-snake.svg" />
+  <img alt="Contribution snake" src="https://raw.githubusercontent.com/vaibhavAP/vaibhavAP/output/github-snake.svg" />
+</picture>
+
 ## 🛠️ Skills
 
 Angular · TypeScript · RxJS · React · Tailwind CSS · Bootstrap · REST APIs · Spring Boot · AWS · CI/CD · Claude Code · MCP
+
+### Skill-wise experience
+
+```mermaid
+xychart-beta
+    title "Years of hands-on experience (from my roles)"
+    x-axis ["TypeScript", "Angular", "REST APIs", "Spring Boot", "AWS", "RxJS", "Bootstrap", "Tailwind CSS", "CI/CD"]
+    y-axis "Years" 0 --> 7
+    bar [6.6, 6.6, 5.6, 5.6, 5.6, 4.7, 3.4, 1.0, 1.0]
+```
+
+🚀 **Currently building with:** React 19 · Claude Code · MCP
 
 ![Angular](https://img.shields.io/badge/Angular-DD0031?logo=angular&logoColor=white)
 ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?logo=typescript&logoColor=white)
@@ -32,6 +68,34 @@ Angular · TypeScript · RxJS · React · Tailwind CSS · Bootstrap · REST APIs
 ![MCP](https://img.shields.io/badge/MCP-000000?logo=anthropic&logoColor=white)
 
 ## 💼 Experience
+
+### Project-wise timeline
+
+```mermaid
+gantt
+    title Career timeline
+    dateFormat YYYY-MM
+    axisFormat %Y
+    section GonnaOrder
+    Full Stack Developer              :2020-05, 2021-05
+    Part-time                         :2021-06, 2023-06
+    Full Stack Dev and Release Manager :2023-07, 2025-12
+    section Prodapt
+    Software Engineer                 :2021-05, 2023-06
+    section Dev Inventive
+    Sr. Full Stack Developer          :active, 2025-12, 2026-12
+    section FindNeo
+    Frontend Engineer (Contract)      :active, 2026-09, 2026-12
+```
+
+```mermaid
+pie showData
+    title Years per company
+    "GonnaOrder" : 3.6
+    "Prodapt" : 2.2
+    "Dev Inventive Solutions" : 1.0
+    "FindNeo (current)" : 0.2
+```
 
 ### Frontend Engineer (Contract) · Fitupco (FindNeo) · Freelance
 *Sep 2026 – Present · India · Remote*
