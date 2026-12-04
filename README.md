@@ -38,6 +38,12 @@ Open to remote roles worldwide, and on-site or hybrid roles in Pune and Mumbai: 
   <img alt="Contribution snake" src="https://raw.githubusercontent.com/vaibhavAP/vaibhavAP/output/github-snake.svg" />
 </picture>
 
+## 🚀 Projects
+
+<!-- PROJECTS:START -->
+*Project list loading: it refreshes automatically.*
+<!-- PROJECTS:END -->
+
 ## 🛠️ Skills
 
 Angular · TypeScript · RxJS · React · Tailwind CSS · Bootstrap · REST APIs · Spring Boot · AWS · CI/CD · Claude Code · MCP
