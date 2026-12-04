@@ -21,6 +21,11 @@ jobs:
           GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
         run: gh api "users/${{ github.repository_owner }}/repos?per_page=100&type=owner&sort=pushed" > repos.json
 
+      - name: Fetch private repositories (counts only, names are never published)
+        env:
+          GH_TOKEN: ${{ secrets.PROFILE_STATS_TOKEN }}
+        run: gh api "user/repos?affiliation=owner&visibility=private&per_page=100" > private.json || echo "[]" > private.json
+
       - name: Rebuild projects section
         env:
           OWNER: ${{ github.repository_owner }}
@@ -59,9 +64,21 @@ jobs:
               table.append(f"| [{r['name']}]({r['html_url']}) | {r['language'] or '—'} | {desc} "
                            f"| {r['stargazers_count']} | {r['pushed_at'][:10]} |")
 
+          try:
+              priv = [r for r in json.load(open("private.json")) if r.get("private") and not r.get("fork")]
+          except Exception:
+              priv = []
+          plangs = {}
+          for r in priv:
+              plangs[r["language"] or "Other"] = plangs.get(r["language"] or "Other", 0) + 1
+          ptxt = ", ".join(f"{k} {v}" for k, v in sorted(plangs.items(), key=lambda x: -x[1]))
+          pline = f"🔒 Plus **{len(priv)} private projects** ({ptxt}): names kept private." if priv else ""
+
           block = "\n".join([
               "<!-- PROJECTS:START -->",
               f"*{len(repos)} public projects, refreshed automatically every 6 hours.*",
+              "",
+              pline,
               "",
               *mind,
               "",
