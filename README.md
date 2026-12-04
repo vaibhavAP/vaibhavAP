@@ -18,23 +18,11 @@ Open to remote roles worldwide, and on-site or hybrid roles in Pune and Mumbai: 
 
 ## 📊 GitHub analytics
 
-*Live, including private work: refreshed automatically every 6 hours.*
+*Live: refreshed automatically every 6 hours.*
 
 <p align="center">
   <img src="./profile-summary-card-output/tokyonight/0-profile-details.svg" alt="Contributions" width="100%" />
 </p>
-<p align="center">
-  <img src="./profile-stats/stats.svg" alt="Stats (public + private)" width="49%" />
-  <img src="./profile-stats/weekday.svg" alt="Contributions by weekday" width="49%" />
-</p>
-<p align="center">
-  <img src="./profile-stats/languages-by-project.svg" alt="Languages by project" width="49%" />
-  <img src="./profile-stats/languages-by-code.svg" alt="Languages by code" width="49%" />
-</p>
-<p align="center">
-  <img src="./profile-stats/active-projects.svg" alt="Where my work went" width="49%" />
-</p>
-
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/vaibhavAP/vaibhavAP/output/github-snake-dark.svg" />
   <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/vaibhavAP/vaibhavAP/output/github-snake.svg" />
