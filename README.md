@@ -41,7 +41,50 @@ Open to remote roles worldwide, and on-site or hybrid roles in Pune and Mumbai: 
 ## 🚀 Projects
 
 <!-- PROJECTS:START -->
-*Project list loading: it refreshes automatically.*
+*16 public projects, refreshed automatically every 6 hours.*
+
+```mermaid
+mindmap
+  root(("16 projects"))
+    L1["Other (14)"]
+      N2["NorthernArk"]
+      N3["taomgt"]
+      N4["globalenterprise"]
+      N5["developerdojo"]
+      N6["taolearning"]
+      N7["focuschef"]
+      N8["focushive"]
+      N9["curiosity"]
+      N10["silkwomen"]
+      N11["taostaff"]
+      N12["taodreams"]
+      N13["taolingoru"]
+      N14["alliedhealthgroup"]
+      N15["instar"]
+    L16["HTML (1)"]
+      N17["TaoStudio"]
+    L18["JavaScript (1)"]
+      N19["The-Builder"]
+```
+
+| Project | Language | Description | ⭐ | Last updated |
+|---|---|---|---|---|
+| [NorthernArk](https://github.com/vaibhavAP/NorthernArk) | — |  | 0 | 2022-03-13 |
+| [taomgt](https://github.com/vaibhavAP/taomgt) | — | Tao Management | 0 | 2020-10-12 |
+| [globalenterprise](https://github.com/vaibhavAP/globalenterprise) | — |  | 0 | 2020-10-05 |
+| [developerdojo](https://github.com/vaibhavAP/developerdojo) | — |  | 0 | 2020-10-04 |
+| [taolearning](https://github.com/vaibhavAP/taolearning) | — | Live Website for Tao Learning | 0 | 2020-10-04 |
+| [focuschef](https://github.com/vaibhavAP/focuschef) | — |  | 0 | 2020-10-04 |
+| [focushive](https://github.com/vaibhavAP/focushive) | — |  | 0 | 2020-10-04 |
+| [curiosity](https://github.com/vaibhavAP/curiosity) | — |  | 0 | 2020-10-04 |
+| [silkwomen](https://github.com/vaibhavAP/silkwomen) | — |  | 0 | 2020-10-04 |
+| [TaoStudio](https://github.com/vaibhavAP/TaoStudio) | HTML | Marietta Movement Studio | 0 | 2020-10-04 |
+| [taostaff](https://github.com/vaibhavAP/taostaff) | — | Tao Staff | 0 | 2020-10-04 |
+| [taodreams](https://github.com/vaibhavAP/taodreams) | — |  | 0 | 2020-10-04 |
+| [taolingoru](https://github.com/vaibhavAP/taolingoru) | — |  | 0 | 2020-10-04 |
+| [alliedhealthgroup](https://github.com/vaibhavAP/alliedhealthgroup) | — |  | 0 | 2020-10-04 |
+| [instar](https://github.com/vaibhavAP/instar) | — | Instar Laboratory | 0 | 2020-10-04 |
+| [The-Builder](https://github.com/vaibhavAP/The-Builder) | JavaScript | This is website for reviews of building. | 1 | 2019-02-26 |
 <!-- PROJECTS:END -->
 
 ## 🛠️ Skills
