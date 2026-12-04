@@ -23,11 +23,6 @@ Open to remote roles worldwide, and on-site or hybrid roles in Pune and Mumbai: 
 <p align="center">
   <img src="./profile-summary-card-output/tokyonight/0-profile-details.svg" alt="Contributions" width="100%" />
 </p>
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/vaibhavAP/vaibhavAP/output/github-snake-dark.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/vaibhavAP/vaibhavAP/output/github-snake.svg" />
-  <img alt="Contribution snake" src="https://raw.githubusercontent.com/vaibhavAP/vaibhavAP/output/github-snake.svg" />
-</picture>
 
 ## 🛠️ Skills
 
