@@ -79,7 +79,7 @@ def card(title, body, height, width=467):
             f'{body}</svg>')
 
 
-def bars(rows, title, unit):
+def bars(rows, title, unit, fixed=False):
     """rows: [(label, value, color)] -> horizontal bar card."""
     rows = rows[:8]
     top = max((v for _, v, _ in rows), default=1) or 1
@@ -93,7 +93,7 @@ def bars(rows, title, unit):
         y += 26
     if not rows:
         body.append(f'<text x="25" y="80" fill="{MUTED}" font-size="13">No data yet</text>')
-    return card(title, "".join(body), max(y + 14, 110))
+    return card(title, "".join(body), 70 + 8 * 26 + 14 if fixed else max(y + 14, 110))
 
 
 def main():
@@ -125,7 +125,7 @@ def main():
             colors[lang["name"]] = lang["color"]
     rows = sorted(((k, v, colors.get(k)) for k, v in by_repo.items()), key=lambda x: -x[1])
     open(f"{OUT}/languages-by-project.svg", "w").write(
-        bars(rows, "Languages by project", lambda v: f"{v} project{'s' if v != 1 else ''}"))
+        bars(rows, "Languages by project", lambda v: f"{v} project{'s' if v != 1 else ''}", fixed=True))
 
     # 3. Languages by code size
     size = {}
@@ -135,7 +135,7 @@ def main():
             colors[e["node"]["name"]] = e["node"]["color"]
     total = sum(size.values()) or 1
     rows = sorted(((k, v / total * 100, colors.get(k)) for k, v in size.items()), key=lambda x: -x[1])
-    open(f"{OUT}/languages-by-code.svg", "w").write(bars(rows, "Languages by code", lambda v: f"{v:.1f}%"))
+    open(f"{OUT}/languages-by-code.svg", "w").write(bars(rows, "Languages by code", lambda v: f"{v:.1f}%", fixed=True))
 
     # 4. Most active projects (commits in the last 12 months); private names hidden
     rows = []
