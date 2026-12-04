@@ -18,18 +18,21 @@ Open to remote roles worldwide, and on-site or hybrid roles in Pune and Mumbai: 
 
 ## 📊 GitHub analytics
 
-*Live: refreshed automatically every 6 hours.*
+*Live, including private work: refreshed automatically every 6 hours.*
 
 <p align="center">
   <img src="./profile-summary-card-output/tokyonight/0-profile-details.svg" alt="Contributions" width="100%" />
 </p>
 <p align="center">
-  <img src="./profile-summary-card-output/tokyonight/3-stats.svg" alt="GitHub stats" width="49%" />
-  <img src="./profile-summary-card-output/tokyonight/4-productive-time.svg" alt="Productive time" width="49%" />
+  <img src="./profile-stats/stats.svg" alt="Stats (public + private)" width="49%" />
+  <img src="./profile-stats/weekday.svg" alt="Contributions by weekday" width="49%" />
 </p>
 <p align="center">
-  <img src="./profile-summary-card-output/tokyonight/1-repos-per-language.svg" alt="Projects per language" width="49%" />
-  <img src="./profile-summary-card-output/tokyonight/2-most-commit-language.svg" alt="Most committed languages" width="49%" />
+  <img src="./profile-stats/languages-by-project.svg" alt="Languages by project" width="49%" />
+  <img src="./profile-stats/languages-by-code.svg" alt="Languages by code" width="49%" />
+</p>
+<p align="center">
+  <img src="./profile-stats/active-projects.svg" alt="Where my work went" width="49%" />
 </p>
 
 <picture>
