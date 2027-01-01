@@ -2,7 +2,7 @@
 
 ![Profile views](https://komarev.com/ghpvc/?username=vaibhavAP&label=Profile%20views&color=7aa2f7&style=for-the-badge)
 
-### Senior Frontend Engineer | Angular | React | TypeScript | Agentic AI | AI-Assisted Software Engineering
+### Founder, AlgoGrid Labs | Websites, Mobile Apps & Software Agents | Senior Frontend Engineer | Angular | React | TypeScript
 
 📍 Uttar Pradesh, India
 
@@ -10,11 +10,11 @@
 
 I'm a senior frontend engineer with 6+ years of building production web applications, mostly in Angular and TypeScript, and currently in React 19.
 
-Most of my work has been product UIs that people use every day: online ordering and store management at GonnaOrder, enterprise applications at Dev Inventive Solutions, telecom UIs at Prodapt, and now the web client of FindNeo, a multi-tenant applicant tracking system. I work across the frontend and the API layer (REST, Spring Boot, AWS Lambda, Amazon API Gateway), and I served as Production Release Manager at GonnaOrder, owning release planning, monitoring and rollbacks.
+Most of my work has been product UIs that people use every day: online ordering and store management at GonnaOrder, enterprise applications at Dev Inventive Solutions, telecom UIs at Prodapt, and most recently the web client of FindNeo, a multi-tenant applicant tracking system. I work across the frontend and the API layer (REST, Spring Boot, AWS Lambda, Amazon API Gateway), and I served as Production Release Manager at GonnaOrder, owning release planning, monitoring and rollbacks.
 
 I also work with agentic AI tools every day. With Claude Code and MCP integrations I explore codebases, implement and debug features and prepare tests, and I write the repository context (AGENTS.md / CLAUDE.md) that keeps coding agents inside a project's rules. I have built reusable Claude Code skills that take an issue to a reviewed pull request and record QA walkthroughs. Every AI-generated change is reviewed and verified before it ships.
 
-Open to remote roles worldwide, and on-site or hybrid roles in Pune and Mumbai: full-time, contract or freelance. Immediate joiner.
+I'm also the founder of AlgoGrid Labs, a small studio that builds websites, mobile apps and software agents for businesses: [algogridlabs.com](https://algogridlabs.com)
 
 ## 📊 GitHub analytics
 
@@ -45,8 +45,19 @@ Angular · TypeScript · RxJS · React · Tailwind CSS · Bootstrap · REST APIs
 
 ## 💼 Experience
 
+### Founder · AlgoGrid Labs · Self-employed
+*Jan 2027 – Present · India · Remote*
+
+Founder of AlgoGrid Labs, a small studio that builds software for businesses, end to end.
+
+- Websites and web apps, and mobile apps for iPhone and Android, from the first sketch to launch.
+- Software agents for customer support, company documents, back-office work and sales enquiries, plus workflow automation.
+- Check and repair of existing apps, and connectors that let customers use a product from the chat tools they already use.
+- Every project has a written scope and a fixed price, is tested before it goes live, and has a person keeping the final say.
+- [algogridlabs.com](https://algogridlabs.com)
+
 ### Frontend Engineer (Contract) · Fitupco (FindNeo) · Freelance
-*Sep 2026 – Present · India · Remote*
+*Sep 2026 – Dec 2026 · India · Remote*
 
 - Build and maintain the React 19 + TypeScript (strict) web client of FindNeo, a multi-tenant applicant tracking system with organisation, agency-portal and staff-console surfaces.
 - Deliver features and fixes across the jobs dashboard, hiring funnel, application review, careers pages and settings, integrating the backend's REST APIs against its OpenAPI contract.
@@ -55,7 +66,7 @@ Angular · TypeScript · RxJS · React · Tailwind CSS · Bootstrap · REST APIs
 - Built reusable Claude Code skills that take a tracked issue to a reviewed pull request and record scripted QA walkthrough videos with measured checks.
 
 ### Sr. Full Stack Developer · Dev Inventive Solutions · Full-time
-*Dec 2025 – Present · Lucknow, Uttar Pradesh, India · Remote*
+*Dec 2025 – Dec 2026 · Lucknow, Uttar Pradesh, India · Remote*
 
 - Develop scalable web applications with Angular, TypeScript, Java (Spring Boot) and REST APIs, focusing on performance, responsiveness and maintainable architecture.
 - Build and integrate frontend modules with backend services, AWS Lambda and API-driven workflows for enterprise applications.
